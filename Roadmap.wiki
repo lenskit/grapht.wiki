@@ -1,7 +1,40 @@
-This page is for Grapht release planning.
+== Grapht Roadmap ==
 
-<<milestone 0.5.0>>
+Release planning for Grapht.
+
+=== Release 0.5 ===
 
 This release will need to be done for LensKit 1.1.
 
-<<milestone 1.0.0>>
+==== Open Issues ====
+
+<<issues milestone=0.5.0&status=open&status=new>>
+
+==== Closed Issues ====
+
+<<issues milestone=0.5.0&status=resolved>>
+
+=== Release 0.6 ===
+
+The next Grapht release.
+
+
+==== Open Issues ====
+
+<<issues milestone=0.6.0&status=open&status=new>>
+
+==== Closed Issues ====
+
+<<issues milestone=0.6.0&status=resolved>>
+
+=== Release 1.0 ===
+
+The "API-stable" release of Grapht. Grapht is sufficiently stable that it provides a good basis for LensKit, but with this release we plan to start making API stability guarantees for Grapht itself.
+
+==== Open Issues ====
+
+<<issues milestone=1.0.0&status=open&status=new>>
+
+==== Closed Issues ====
+
+<<issues milestone=1.0.0&status=resolved>>
