@@ -12,7 +12,7 @@ To start using grapht, configure and build an `Injector`.
     ...
     InjectorBuilder builder = new InjectorBuilder();
     builder.bind(MyInterface1.class).to(MyImpl1.class); // singleton
-    builder.bind(MyInterface2.class).to(MyImpl2.class); // new instance per getInstance
+    builder.bind(MyInterface2.class).unshared().to(MyImpl2.class); // new instance per getInstance
     Injector injector = builder.build();
 
 Then, you can use this injector to retrieve instances:
