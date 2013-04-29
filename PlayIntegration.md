@@ -53,10 +53,9 @@ The class:
          * Configure grapht dependencies here.
          */
         private static Injector createInjector() {
-            logger.info("Instantiate and configure the grapht injector");
-    
             InjectorBuilder builder = new InjectorBuilder();
             // configure grapht here
+            builder.bind(FooDependency.class).to(FancyFooDependency.class);
             return builder.build();
         }
     }
