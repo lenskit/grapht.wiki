@@ -25,3 +25,8 @@ Make sure that your injectables (like MyImpl1 and MyImpl2) have a default constr
 ### Development
 
 - [Roadmap](Roadmap) for planning Grapht releases.
+
+
+### Guides
+
+- [Play 2 Integration](PlayIntegration)
