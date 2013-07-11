@@ -21,6 +21,9 @@ Then, you can use this injector to retrieve instances:
 
 Make sure that your injectables (like MyImpl1 and MyImpl2) have a default constructor, or that the constructor is annotated with `@Inject` and depends on injectable types.
 
+### Documentation
+
+- [Qualifier Matchers](QualifierMatchers)
 
 ### Development
 
