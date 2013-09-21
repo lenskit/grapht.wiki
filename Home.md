@@ -25,11 +25,6 @@ Make sure that your injectables (like MyImpl1 and MyImpl2) have a default constr
 
 - [Qualifier Matchers](QualifierMatchers)
 
-### Development
-
-- [Roadmap](Roadmap) for planning Grapht releases.
-
-
 ### Guides
 
 - [Play 2 Integration](PlayIntegration)
